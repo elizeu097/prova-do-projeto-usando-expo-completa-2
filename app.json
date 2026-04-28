@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "skyline-app",
+    "slug": "skyline-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.seu.skylineapp",
+      "backgroundColor": "#E6F4FE",
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "output": "static",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
